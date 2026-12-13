@@ -1,16 +1,21 @@
-## Hi there 👋
+# Islam Nasef
 
-<!--
-**islamnasf/islamnasf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Full-Stack Developer | Backend Lead**
 
-Here are some ideas to get you started:
+I build backend-heavy web applications and APIs with Laravel and PHP, with MySQL for data and JavaScript on the front end. My work covers JWT and session authentication, payment gateway integrations, order and delivery flows, and admin dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Stack:** Laravel, PHP, MySQL, JavaScript
+- **LinkedIn:** [islam-nasf](https://www.linkedin.com/in/islam-nasf-a65536272)
+
+## Selected projects
+
+| Project | What it is |
+| --- | --- |
+| [tocaan](https://github.com/islamnasf/tocaan) | Order and payment management REST API: JWT auth, orders and items, payment gateways behind a strategy interface, feature tests |
+| [Flojics-Assessment](https://github.com/islamnasf/Flojics-Assessment) | Ticket escalation service (Laravel + Vue 3) with email and Slack notifications, retries and a notification log |
+| [Cold-storage](https://github.com/islamnasf/Cold-storage) | Cold-storage warehouse API: fridges, chambers, price lists, clients, rental terms and expenses |
+| [VEGETABLE_CART](https://github.com/islamnasf/VEGETABLE_CART) | Produce ordering API with customer and delivery-driver auth, catalogue and delivery lifecycle |
+| [management](https://github.com/islamnasf/management) | Hotel orders admin dashboard (Laravel 12, Blade, Breeze) |
+| [meccaOnline](https://github.com/islamnasf/meccaOnline) | Vendors and services marketplace dashboard (Laravel 12, Blade, Breeze) |
+| [seal-rahmk](https://github.com/islamnasf/seal-rahmk) | Social API with posts, comments, likes, plus a hadith / azkar / doaa library |
+| [Restaurant](https://github.com/islamnasf/Restaurant) | Restaurant management system: menu, reservations, chefs, cart and orders |
